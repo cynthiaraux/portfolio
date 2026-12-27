@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes projets — Cynthia Raux</title>
+    <meta name="description" content="Projets de Cynthia Raux : création de marque, marketing digital, communication, événementiel et management.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <!-- Les projets se modifient dans js/projets.js -->
+    <script src="js/projets.js?v=2" defer></script>
+    <script src="js/main.js?v=2" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="logo">Cynthia Raux</a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="projets.html" aria-current="page">Projets</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <span class="eyebrow reveal">03 — Mes projets</span>
+        <h1 class="display reveal" data-delay="1">Projets<br><em>choisis</em></h1>
+        <p class="reveal" data-delay="2">De la création de ma marque au pilotage de campagnes et d’équipes. Cliquez sur
+            un projet pour en découvrir l’objectif, les missions et les résultats.</p>
+    </section>
+
+    <ul class="projects" id="projects"></ul>
+</main>
+
+<dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <button class="modal-close" type="button" aria-label="Fermer">×</button>
+    <div class="modal-content"></div>
+</dialog>
+
+<footer class="footer">
+    <span>© 2026 Cynthia Raux</span>
+    <nav>
+        <a href="https://www.linkedin.com/in/cynthia-r-300a06b2/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:cynthia.raux@gmail.com">E-mail</a>
+    </nav>
+</footer>
+
+</body>
+</html>

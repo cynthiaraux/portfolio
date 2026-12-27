@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Cynthia Raux</title>
+    <meta name="description" content="Contacter Cynthia Raux, cheffe de projet marketing & communication.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <script src="js/main.js?v=2" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="logo">Cynthia Raux</a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="projets.html">Projets</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <span class="eyebrow reveal">04 — Contact</span>
+        <h1 class="display reveal" data-delay="1">Échangeons<br><em>ensemble</em></h1>
+        <p class="reveal" data-delay="2">Un poste, un projet ou une collaboration : je vous réponds avec plaisir.</p>
+    </section>
+
+    <div class="contact">
+        <div class="contact-list reveal">
+            <a class="contact-item" href="mailto:cynthia.raux@gmail.com">
+                <small>E-mail</small>
+                <span>cynthia.raux@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://www.linkedin.com/in/cynthia-r-300a06b2/" target="_blank" rel="noopener">
+                <small>LinkedIn</small>
+                <span>Cynthia Raux ↗</span>
+            </a>
+            <!-- CV : déposer le fichier dans cv/CV-Cynthia-Raux.pdf -->
+            <a class="contact-item" href="cv/CV-Cynthia-Raux.pdf" download>
+                <small>Curriculum vitae</small>
+                <span>Télécharger mon CV ↓</span>
+            </a>
+            <div class="contact-item">
+                <small>Localisation</small>
+                <span>Aix-en-Provence</span>
+            </div>
+        </div>
+
+        <!-- Sans serveur, le formulaire ouvre la messagerie du visiteur.
+             Pour un envoi direct : créer un formulaire sur formspree.io et mettre son adresse dans action="" -->
+        <form class="form reveal" id="contact-form" data-to="cynthia.raux@gmail.com" method="POST" data-delay="1">
+            <div class="form-row">
+                <div class="field">
+                    <label for="nom">Nom</label>
+                    <input id="nom" name="nom" type="text" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="email">E-mail</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+            </div>
+            <div class="field">
+                <label for="objet">Objet</label>
+                <input id="objet" name="objet" type="text">
+            </div>
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <div>
+                <button class="btn btn-primary" type="submit">Envoyer <span class="arrow">→</span></button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</main>
+
+<footer class="footer">
+    <span>© 2026 Cynthia Raux</span>
+    <nav>
+        <a href="https://www.linkedin.com/in/cynthia-r-300a06b2/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:cynthia.raux@gmail.com">E-mail</a>
+    </nav>
+</footer>
+
+</body>
+</html>

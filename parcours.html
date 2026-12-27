@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon parcours — Cynthia Raux</title>
+    <meta name="description" content="Parcours de Cynthia Raux : management, développement commercial, marketing et communication.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <script src="js/main.js?v=2" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="logo">Cynthia Raux</a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html" aria-current="page">Parcours</a>
+        <a href="projets.html">Projets</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <span class="eyebrow reveal">02 — Mon parcours</span>
+        <h1 class="display reveal" data-delay="1">Une évolution<br><em>cohérente</em></h1>
+        <p class="reveal" data-delay="2">Du développement commercial au marketing digital, en passant par le management
+            d’équipes : chaque étape a nourri la suivante.</p>
+    </section>
+
+    <div class="filters reveal" role="group" aria-label="Filtrer le parcours">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">Tout</button>
+        <button class="filter" type="button" data-filter="management" aria-pressed="false">Management</button>
+        <button class="filter" type="button" data-filter="commercial" aria-pressed="false">Développement commercial</button>
+        <button class="filter" type="button" data-filter="marketing" aria-pressed="false">Marketing &amp; communication</button>
+        <button class="filter" type="button" data-filter="formation" aria-pressed="false">Formation</button>
+    </div>
+
+    <!-- Pour ajouter une étape : copier un bloc <li class="step">…</li>.
+         data-themes accepte : management, commercial, marketing, formation -->
+    <ol class="timeline">
+        <span class="timeline-progress" aria-hidden="true"></span>
+
+        <li class="step" data-themes="marketing">
+            <span class="step-date">2024 — Auj.</span>
+            <div class="step-body">
+                <span class="step-company">IKOSOFT · Aix-en-Provence</span>
+                <h3>Consultante marketing &amp; communication digitale</h3>
+                <p>Stratégie marketing, projets multicanaux, création de contenus et pilotage de la performance pour un
+                    éditeur SaaS dédié aux professionnels de la beauté.</p>
+                <ul class="step-tags"><li>Stratégie marketing</li><li>Gestion de projet</li><li>KPI &amp; ROI</li></ul>
+            </div>
+        </li>
+
+        <li class="step is-featured" data-themes="formation marketing">
+            <span class="step-date">2024 — 2026</span>
+            <div class="step-body">
+                <span class="step-company">Euridis Business School · Aix-en-Provence</span>
+                <h3>Master Marketing Digital &amp; Business</h3>
+                <p>Un choix assumé après dix ans d’expérience : ajouter l’expertise digitale à une solide culture
+                    commerciale et managériale.</p>
+                <ul class="step-tags"><li>Marketing digital</li><li>Stratégie de marque</li><li>Business</li></ul>
+            </div>
+        </li>
+
+        <li class="step" data-themes="commercial management">
+            <span class="step-date">2022 — 2024</span>
+            <div class="step-body">
+                <span class="step-company">Allianz · Aix-en-Provence</span>
+                <h3>Responsable développement commercial &amp; relation client</h3>
+                <p>Développement d’un portefeuille de clients professionnels, conseil en assurance, prévoyance et
+                    épargne, intégration et accompagnement des nouveaux collaborateurs.</p>
+                <ul class="step-tags"><li>B2B</li><li>Relation client</li><li>Management</li></ul>
+            </div>
+        </li>
+
+        <li class="step" data-themes="commercial management">
+            <span class="step-date">2018 — 2022</span>
+            <div class="step-body">
+                <span class="step-company">Mutuelle Nationale Territoriale · Chartres</span>
+                <h3>Responsable du développement commercial &amp; des relations institutionnelles</h3>
+                <p>Pilotage du portefeuille d’adhérents, actions auprès des collectivités locales, analyse de
+                    performance et tutorat d’un alternant.</p>
+                <ul class="step-tags"><li>Relations institutionnelles</li><li>Leadership</li><li>Analyse de performance</li></ul>
+            </div>
+        </li>
+
+        <li class="step" data-themes="commercial">
+            <span class="step-date">2016 — 2018</span>
+            <div class="step-body">
+                <span class="step-company">AG2R La Mondiale · Chartres</span>
+                <h3>Conseillère spécialisée retraite &amp; protection sociale</h3>
+                <p>Entretiens personnalisés, analyse des situations individuelles et accompagnement des adhérents.</p>
+                <ul class="step-tags"><li>Conseil</li><li>Analyse des besoins</li></ul>
+            </div>
+        </li>
+
+        <li class="step" data-themes="marketing commercial management">
+            <span class="step-date">2012 — 2014</span>
+            <div class="step-body">
+                <span class="step-company">Groupe Nord Littoral · Calais</span>
+                <h3>Chargée de marketing &amp; développement commercial</h3>
+                <p>Animation d’une équipe commerciale, création de supports promotionnels et développement d’un
+                    portefeuille d’annonceurs.</p>
+                <ul class="step-tags"><li>Communication publicitaire</li><li>Management d’équipe</li><li>B2B</li></ul>
+            </div>
+        </li>
+
+        <li class="step" data-themes="management">
+            <span class="step-date">2011 — 2015</span>
+            <div class="step-body">
+                <span class="step-company">Centre de loisirs du Val de Liane</span>
+                <h3>Animatrice</h3>
+                <p>Encadrement de groupes de 3 à 16 ans et organisation d’activités éducatives et culturelles.</p>
+                <ul class="step-tags"><li>Organisation</li><li>Leadership</li></ul>
+            </div>
+        </li>
+    </ol>
+
+    <section class="cta-band reveal">
+        <h2 class="display">Voir ce parcours <em>en action</em></h2>
+        <p>Une sélection de projets qui illustrent ces expériences.</p>
+        <a href="projets.html" class="btn">Mes projets <span class="arrow">→</span></a>
+    </section>
+</main>
+
+<footer class="footer">
+    <span>© 2026 Cynthia Raux</span>
+    <nav>
+        <a href="https://www.linkedin.com/in/cynthia-r-300a06b2/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:cynthia.raux@gmail.com">E-mail</a>
+    </nav>
+</footer>
+
+</body>
+</html>
